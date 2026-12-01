@@ -46,7 +46,7 @@ jobs:
 
       # antmicro/renode-test-action does not expand ** globs; pass concrete paths.
       - name: Run Renode smoke test
-        uses: antmicro/renode-test-action@v5
+        uses: antmicro/renode-test-action@v6
         with:
           tests-to-run: simulation/renode/tests/firmware_smoke.robot
           artifacts-path: simulation/renode/test-results
